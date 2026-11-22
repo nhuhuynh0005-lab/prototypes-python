@@ -6,7 +6,7 @@
 touch <name>.py
 ```
 
-## Run a prototype
+## Run a Python file
 
 ```sh
 python3 <name>.py
